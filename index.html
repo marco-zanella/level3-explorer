@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <link href="vis.css" rel="stylesheet" type="text/css">
+    <link href="style.css" rel="stylesheet" type="text/css">
+  </head>
+  <body>
+    <div id="map"></div>
+    <div id="directions">
+        <h2>Trova percorso</h2>
+        <label for="select_source">Da:</label>
+        <select name="source" id="select_source"></select>
+        
+        <label for="select_destination">A:</label>
+        <select name="destination" id="select_destination"></select>
+        
+        <button id="find_path_button">Calcola</button>
+        
+        <div id="path_info">
+        </div>
+    </div>
+  
+    <script src="jQuery.js"></script>
+    <script src="vis.js"></script>
+    
+    <script src="Node.js"></script>
+    <script src="Edge.js"></script>
+    <script src="Graph.js"></script>
+    <script src="data.js"></script>
+    
+    <script src="visualization.js"></script>
+  </body>
+</html> 

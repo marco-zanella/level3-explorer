@@ -1,0 +1,57 @@
+html, body {
+    margin: 0;
+    padding: 0;
+}
+
+#map {
+  width: 80%;
+  height: 100vh;
+  border-right: 1px solid #CCC;
+}
+
+#directions {
+    width: 20%;
+    position: fixed;
+    right: 0;
+    top: 0;
+    padding: 0.5em;
+    box-sizing: border-box;
+}
+
+#directions label {
+    display: block;
+    font-weight: bold;
+}
+
+#directions select {
+    display: block;
+    width: 100%;
+    margin-bottom: 0.5em;
+}
+
+#directions button {
+    display: block;
+    width: 100%;
+    margin: 0.5em auto;
+    cursor: pointer;
+}
+
+#directions #path_info .node-label {
+    display: block;
+    font-family: monospace;
+}
+
+#directions #path_info .node-label:before {
+    content: "> ";
+    font-family: monospace;
+}
+
+#directions #path_info .direction-label {
+    display: block;
+    font-family: monospace;
+}
+
+#directions #path_info .direction-label:before {
+    content: "| ";
+    font-family: monospace;
+}
